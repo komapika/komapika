@@ -21,6 +21,7 @@ i mostly join parties at docks .
 
 respect my boundaries please .
 
+My strawpage and ata is currently WIP right now.
 🏳️‍⚧️ 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&duration=1500&pause=102&delay=10&color=F7E23E&width=435&lines=Holy+Chain;Steal+Chain;Chain+Jail;Dowsing+Chain;Judgment+Chain;Emperor+Time;Koma+x+kurapika+canon+%F0%9F%98%85%F0%9F%98%85)](https://git.io/typing-svg)
 
